@@ -1,0 +1,22 @@
+# Environment
+.env
+
+# Virtual environment
+myenv/
+venv/
+env/
+resenv/
+
+# Generated reports (optional - keep private)
+reports/*.md
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
